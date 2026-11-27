@@ -1,0 +1,10 @@
+echo "--- Execv Simulation ---"
+echo "Enter a unix command to execute (e.g., ls, date, whoami):"
+read cmd
+
+echo "About to execute '$cmd' and replace/hand over process context..."
+echo "----------------------------------------"
+
+exec $cmd
+
+echo "This line will not print because exec replaces the shell process."

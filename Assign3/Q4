@@ -1,0 +1,14 @@
+echo "Enter a character:"
+read -r char
+
+case "$char" in
+    [aeiouAEIOU])
+        echo "$char is a Vowel"
+        ;;
+    [a-zA-Z])
+        echo "$char is a Consonant"
+        ;;
+    *)
+        echo "Invalid input (not a single alphabet character)"
+        ;;
+esac 

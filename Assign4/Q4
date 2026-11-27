@@ -1,0 +1,15 @@
+echo "--- File Management Simulation ---"
+filename="testfile.txt"
+
+echo "Enter text to write into the file:"
+read user_text
+
+echo "$user_text" > "$filename"
+echo "Successfully wrote data to '$filename'."
+
+echo "Reading data back from '$filename':"
+echo "----------------------------------------"
+cat < "$filename"
+echo "----------------------------------------"
+
+echo "File operations completed and closed successfully."

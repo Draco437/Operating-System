@@ -1,0 +1,14 @@
+echo "--- Fork System Call Simulation ---"
+echo "Current Shell Process ID (PID): $$"
+
+(
+    echo "-> Child Process started. PID: $$, Parent PID: $PPID"
+    sleep 2
+    echo "-> Child Process exiting."
+) &
+
+child_pid=$!
+echo "Parent Process continuing. Spawned Child PID: $child_pid"
+
+wait $child_pid
+echo "Parent Process: Child has completed. Exiting."

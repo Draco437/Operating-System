@@ -1,0 +1,11 @@
+echo "Enter filename:"
+read filename
+
+if [ -f "$filename" ]; then
+    lines=`wc -l < "$filename"`
+    words=`wc -w < "$filename"`
+    echo "Total Lines: $lines"
+    echo "Total Words: $words"
+else
+    echo "File does not exist."
+fi

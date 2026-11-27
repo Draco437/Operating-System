@@ -1,0 +1,14 @@
+echo "--- System Information ---"
+echo "OS Version: `uname -a`"
+echo ""
+echo "CPU Details:"
+lscpu | head -n 10
+echo ""
+echo "Memory Usage:"
+free -h
+echo ""
+echo "Disk Usage:"
+df -h /
+echo ""
+echo "Network Details:"
+ip a || ifconfig

@@ -1,0 +1,9 @@
+if [ $# -lt 2 ]; then
+echo "Usage: $0 string1 string2"
+exit 1
+fi
+if [ "$1" = "$2" ]; then
+echo "Strings are equal."
+else
+echo "Strings are not equal."
+fi

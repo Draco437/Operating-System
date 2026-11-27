@@ -1,0 +1,12 @@
+echo "Enter filename:"
+read filename
+
+if [ -e "$filename" ]; then
+    echo "--- File Information ---"
+    echo "Size: `stat -c %s "$filename"` bytes"
+    echo "Permissions: `stat -c %A "$filename"`"
+    echo "Owner: `stat -c %U "$filename"`"
+    echo "Last Modified: `stat -c %y "$filename"`"
+else
+    echo "File does not exist."
+fi
